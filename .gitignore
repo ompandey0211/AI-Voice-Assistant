@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# API config
+config.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
